@@ -1,0 +1,29 @@
+Timestamp: 2026-11-27 23:14:42 UTC
+Hostname: ip-10-20-1-120.eu-north-1.compute.internal
+--- Nginx Status ---
+active
+--- Listening Sockets ---
+Netid State  Recv-Q Send-Q                  Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0                           127.0.0.1:323       0.0.0.0:*   
+udp   UNCONN 0      0                    10.20.1.120%ens5:68        0.0.0.0:*   
+udp   UNCONN 0      0                               [::1]:323          [::]:*   
+udp   UNCONN 0      0      [fe80::4ff:dfff:fec7:369]%ens5:546          [::]:*   
+tcp   LISTEN 0      128                           0.0.0.0:22        0.0.0.0:*   
+tcp   LISTEN 0      511                           0.0.0.0:80        0.0.0.0:*   
+tcp   LISTEN 0      128                              [::]:22           [::]:*   
+tcp   LISTEN 0      511                              [::]:80           [::]:*   
+--- Local HTTP Check ---
+HTTP/1.1 200 OK
+Server: nginx/1.30.7
+Date: Fri, 27 Nov 2026 23:14:42 GMT
+Content-Type: text/html
+Content-Length: 102
+Last-Modified: Fri, 27 Nov 2026 23:03:51 GMT
+Connection: keep-alive
+ETag: "6b0a0c57-66"
+Accept-Ranges: bytes
+
+--- Disk & Uptime ---
+ 23:14:42 up 38 min,  2 users,  load average: 0.00, 0.00, 0.00
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p1  8.0G  1.7G  6.3G  21% /
