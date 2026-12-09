@@ -2,7 +2,7 @@
 
 The following diagram illustrates the EduPulse AWS infrastructure deployed in the Stockholm region (`eu-north-1`).
 
-![EduPulse AWS Infrastructure Architecture](images/edupulse-architecture.png)
+![EduPulse AWS Infrastructure Architecture](/edupulse-architecture.png)
 
 
 
