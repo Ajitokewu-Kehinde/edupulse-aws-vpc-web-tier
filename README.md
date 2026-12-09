@@ -1,5 +1,3 @@
-##**Architecture Overview**
-
 # EduPulse Production Web Tier on AWS (`eu-north-1`)
 
 Production-patterned single-tier web infrastructure deployed in **AWS Europe (Stockholm) — `eu-north-1`** with isolated public/private subnetting, explicit route tables, static Elastic IP addressing, and automated Linux Nginx verification.
@@ -22,7 +20,7 @@ Production-patterned single-tier web infrastructure deployed in **AWS Europe (St
 - `edupulse-verification.log` — Live service, socket, and HTTP `200 OK` verification snapshot from the EC2 instance.
 
 
-##**The Infrastructure**
+
 
 ## Infrastructure Design: Public and Private Subnet Architecture
 
