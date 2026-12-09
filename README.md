@@ -1,3 +1,11 @@
+## Architecture Diagram
+
+The following diagram illustrates the EduPulse AWS infrastructure deployed in the Stockholm region (`eu-north-1`).
+
+![EduPulse AWS Infrastructure Architecture](images/edupulse-architecture.png)
+
+
+
 # EduPulse Production Web Tier on AWS (`eu-north-1`)
 
 Production-patterned single-tier web infrastructure deployed in **AWS Europe (Stockholm) — `eu-north-1`** with isolated public/private subnetting, explicit route tables, static Elastic IP addressing, and automated Linux Nginx verification.
